@@ -6,7 +6,8 @@
     "build": "next build",
     "start": "next start",
     "test": "node --test tests/*.test.mjs",
-    "browser": "node tests/browser.mjs"
+    "browser": "node tests/browser.mjs",
+    "static": "PIXELATE_STATIC=1 next build && node scripts/static.mjs"
   },
   "dependencies": {
     "@fontsource/pixelify-sans": "^5.3.1",

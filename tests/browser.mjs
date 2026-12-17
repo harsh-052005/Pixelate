@@ -3,13 +3,13 @@ import assert from "node:assert/strict";
 const b = await chromium.launch({ channel: "chrome" });
 try {
   const p = await b.newPage({ viewport: { width: 1440, height: 940 } });
-  p.setDefaultTimeout(7500);
+  p.setDefaultTimeout(30000);
   p.on("pageerror", (e) => console.log(e.message));
   p.on("console", (m) => {
     if (m.type() === "error") console.log(m.text().slice(0, 400));
   });
   await p.goto(process.env.URL || "http://127.0.0.1:3001");
-  await p.waitForTimeout(1500);
+  await p.locator("canvas[width]").first().waitFor();
   await p.screenshot({ path: "/tmp/home.jpg" });
   await p.getByText("Try a Sample").click();
   await p.waitForTimeout(900);

@@ -30,4 +30,4 @@ Input is limited to 64 MP. The working grid is limited to 4 MP and 8192 px per s
 
 Copyright © 2026 Harsh Sinha. All rights reserved. See [LICENSE](LICENSE) for hosted use and [third-party notices](public/licenses.txt) for bundled libraries and fonts.
 
-For static hosting, run `PIXELATE_STATIC=1 npm run build` on macOS or Linux. Publish the contents of `out/` at the host root, including `_next/`. Never upload the source tree or server build. The initial Hatchable deployment is a snapshot. After changes, rebuild and redeploy separately from the GitHub push.
+For static hosting, run `npm run static` on macOS or Linux. Publish the contents of `out/` at the host root, including `_next/`. Never upload the source tree or server build. The initial Hatchable deployment is a snapshot. After changes, rebuild and redeploy separately from the GitHub push.
