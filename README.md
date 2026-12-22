@@ -1,5 +1,7 @@
 # Pixelate
 
+**[Open live app ↗](https://pixelate-one.vercel.app/)**
+
 Phase 1 is a local photo editor built with Next.js App Router, strict TypeScript, React, CSS, Canvas and a dedicated Web Worker. There are no backend credentials, tracking scripts or image upload endpoints.
 
 ## Run and verify
